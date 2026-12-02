@@ -1,13 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/exiacademy/exi-academy/releases/download/v1.4/ExiAcademy.v.1.4.apk",
-  "sha256": "598761b4555a53723ab96f5e47fd182a9682faf0968842555668e604eb496778",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/exiacademy/exi-academy/releases/download/v1.5/ExiAcademy.v.1.5.apk",
+  "sha256": "6cd789811dccb70ad3ebba556a99079d26d5148344c4fd4070c3ee501aff3601",
   "changelog": [
-    "Nový dizajn hlavného menu a sekcie nástrojov.",
-    "Pomôcka na výber veľkosti rukavíc.",
-    "Automatická kontrola aktualizácií aplikácie a školení.",
-    "Hromadné sťahovanie a automatické zaradenie školení.",
-    "Aktualizovaný návod a univerzálny AI prompt."
+    "Nové logo a modernizované hlavné menu.",
+    "Nové grafické dlaždice a obrázky nástrojov.",
+    "Prehľadnejšie nastavenia a presunutie tvorby školení do nastavení.",
+    "Optimalizácia grafiky pomocou WebP."
   ]
 }
