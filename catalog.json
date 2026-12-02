@@ -1,0 +1,264 @@
+{
+    "trainings":  [
+                      {
+                          "id":  "train_e2d7c873ac68",
+                          "title":  "AMULET – montáž a servis bicyklov",
+                          "categoryId":  "hw",
+                          "subcategoryId":  "other_hw",
+                          "version":  2,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_AMULET_Montaz_a_Servis.zip",
+                          "sizeBytes":  7082,
+                          "sha256":  "cf8673d35324842935e182d1ee6c90b841b125582cb529c0eee1fd2295b03afd",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "bezky-a-doplnky",
+                          "title":  "Bežky a doplnky",
+                          "categoryId":  "winter",
+                          "subcategoryId":  "cross_country",
+                          "version":  4,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Bezky_a_doplnky.zip",
+                          "sizeBytes":  1313993,
+                          "sha256":  "b48cbf44ada27ccc23ebc680c343445256140c787b97d5c2e82b91503750d6b6",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-bicykle-zaklady-2026-v1",
+                          "title":  "Bicykle – základné informácie pre predajcu",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "cycling",
+                          "version":  2,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Bicykle.zip",
+                          "sizeBytes":  1311413,
+                          "sha256":  "180280044718cbc0f44f01c8058e14afb395d034d24412205e7790d3d594e352",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "heat-holders",
+                          "title":  "HEAT HOLDERS",
+                          "categoryId":  "other",
+                          "subcategoryId":  "customer_service",
+                          "version":  2,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_HEAT_HOLDERS.zip",
+                          "sizeBytes":  711709,
+                          "sha256":  "c617d7282bd5836fd8c66cb0e3231f152fefdf5c7505cbf4fdd719d2491be152",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-hoka-zaklady-2026-v1",
+                          "title":  "HOKA – základy pre predajcu",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "running",
+                          "version":  4,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_HOKA_.zip",
+                          "sizeBytes":  17227207,
+                          "sha256":  "9e0272220bc1574d70797715f4aa82f08286ce668b09136be6839048bcaa1057",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "inline-korcule-fila-predaj-v3",
+                          "title":  "Inline korčule FILA – výber, technika a ochrana",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "other_summer",
+                          "version":  4,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Inline_Korcule.zip",
+                          "sizeBytes":  1225555,
+                          "sha256":  "41c77ab93a4b3d1ed03285511aa9709d0fd8d5dae5351875f6af67f93ee662b8",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-kayland-turistika-2026-v1",
+                          "title":  "KAYLAND – turistická obuv a predaj",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "hiking",
+                          "version":  4,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_KAYLAND_.zip",
+                          "sizeBytes":  13314067,
+                          "sha256":  "61dab4d7ecfdee6b3b59ee16f8684e15ca7c6a59d0c4e0b0784952a07897226e",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-kolobezky-2026",
+                          "title":  "Kolobežky – produktové školenie",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "other_summer",
+                          "version":  2,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Kolobezky_.zip",
+                          "sizeBytes":  1468648,
+                          "sha256":  "75e1ff1dd71ede9f205cdcde6473408acad0c25de3c36e0d8b827d47d42dd5bd",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-korcule-ladove-sporty-hokej-2026",
+                          "title":  "Školenie – Korčule na ľad a hokej",
+                          "categoryId":  "winter",
+                          "subcategoryId":  "ice_skating",
+                          "version":  29,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Korcule.zip",
+                          "sizeBytes":  7984152,
+                          "sha256":  "b8d750edcb27f23fec9e340cd50a72bea601daa1cb5f0ffd23280976e28a04e0",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-loptove-sporty-2026-v1",
+                          "title":  "LOPTOVÉ ŠPORTY – interné školenie",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "other_summer",
+                          "version":  7,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Loptove_sporty.zip",
+                          "sizeBytes":  3671173,
+                          "sha256":  "29e2746cb2c5424611fed2f144bae61ff96f450596809d33b702d880b34d3d68",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-lyze-zaklady-2026-v1",
+                          "title":  "Lyže – základy pre predajcu",
+                          "categoryId":  "winter",
+                          "subcategoryId":  "skiing",
+                          "version":  6,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Lyze_2026.zip",
+                          "sizeBytes":  25717135,
+                          "sha256":  "50ad3e0fbed97f5cbad4a52303ec8669832b7e14591dd076f948f135eb5f5d2c",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-lyziarky-2026",
+                          "title":  "EXI Academy – Lyžiarky",
+                          "categoryId":  "winter",
+                          "subcategoryId":  "skiing",
+                          "version":  2,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Lyziarky.zip",
+                          "sizeBytes":  25561676,
+                          "sha256":  "d7a0acacac85d80cc5b22dd4c9d842d9ac5fd26a5f3215f0db1304983eddd94c",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-navody-na-pouzitie-2026-v3",
+                          "title":  "Návody na použitie pri predaji tovaru",
+                          "categoryId":  "other",
+                          "subcategoryId":  "customer_service",
+                          "version":  6,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Navody_na_pouzitie.zip",
+                          "sizeBytes":  1619328,
+                          "sha256":  "78a9b0a22f2ea97d32d98707e0c020eaedb769810921b448a5b33ef584550d74",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-osetrovacie-pripravky-2026-v3",
+                          "title":  "Ošetrovacie prípravky",
+                          "categoryId":  "other",
+                          "subcategoryId":  "customer_service",
+                          "version":  6,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Osetrovacie_pripravky_.zip",
+                          "sizeBytes":  267106,
+                          "sha256":  "653fa84e924688d4d22c216a94868ba1b7c8e8e2793ae8ec4dd2c655854fee47",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-polarizacia-2026-v1",
+                          "title":  "Polarizácia okuliarov",
+                          "categoryId":  "other",
+                          "subcategoryId":  "customer_service",
+                          "version":  2,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Polarizacia_.zip",
+                          "sizeBytes":  899673,
+                          "sha256":  "75b48c5fe7b1dbdad6c9edc37344a2bc753ca7ea9857b136f219c72decb64606",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "lyziarske-okuliare-rukavice-palice",
+                          "title":  "Lyžiarske doplnky – prilby, okuliare, rukavice a palice",
+                          "categoryId":  "winter",
+                          "subcategoryId":  "skiing",
+                          "version":  22,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_prilby%2C%20palice%2C%20okuliare%20zima.zip",
+                          "sizeBytes":  9736318,
+                          "sha256":  "c021f897bc59347cded6541a52dfc71a34374619422684231897ee5b9a600397",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-tecnica-2026-v1",
+                          "title":  "TECNICA – outdoorová obuv",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "hiking",
+                          "version":  23,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Tecnica_.zip",
+                          "sizeBytes":  9480314,
+                          "sha256":  "19b169f62186ed355872891cf2e812f7230a985e6498a3f953937e2d88076d43",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-trezeta-2026-v1",
+                          "title":  "TREZETA – turistická obuv",
+                          "categoryId":  "summer",
+                          "subcategoryId":  "hiking",
+                          "version":  3,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Trezeta_.zip",
+                          "sizeBytes":  7313273,
+                          "sha256":  "6c74c0e8fe327605549133854e018a3b72fb5f3e2188e0825f1dd830a31c2ffa",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "exi-under-armour-2026-v1",
+                          "title":  "UNDER ARMOUR – technológie",
+                          "categoryId":  "other",
+                          "subcategoryId":  "customer_service",
+                          "version":  2,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Under_Armour_25.zip",
+                          "sizeBytes":  2207172,
+                          "sha256":  "f8fa3ca6d66aa15598315fb87ef8d3c86599cc0c6c70c9d30d7a1ce55ba5cc2d",
+                          "changelog":  [
+
+                                        ]
+                      },
+                      {
+                          "id":  "under-armour-fw26",
+                          "title":  "Under Armour – FW26",
+                          "categoryId":  "other",
+                          "subcategoryId":  "customer_service",
+                          "version":  3,
+                          "url":  "https://exiacademy.github.io/exi-academy/skolenia/EXI_Academy_Under_Armour_FW26.zip",
+                          "sizeBytes":  3355028,
+                          "sha256":  "a32a55c5b255f322c0021275673afb3e6c2ac93832fdb1aa6a60a978cc376a4f",
+                          "changelog":  [
+
+                                        ]
+                      }
+                  ]
+}
