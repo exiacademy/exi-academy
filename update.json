@@ -3,11 +3,11 @@
   "versionName": "1.6",
   "releaseName": "EXI Academy 1.6",
   "releaseDate": "2026-12-22",
-  "releaseNotes": [
+  "apkUrl": "https://github.com/exiacademy/exi-academy/releases/download/v1.6/ExiAcademy.v.1.6.apk",
+  "sha256": "429abab9a6f77bd05d6a9ef06476161881086223c420f927dd924fab94e1498a",
+  "changelog": [
     "Pridaná offline kalkulačka výberu bežeckých lyží.",
     "Hero obrázok kalkulačky optimalizovaný na 1024 × 576 px.",
     "Aktualizačný systém overuje SHA-256, identitu balíčka, vyšší versionCode a podpisový certifikát."
-  ],
-  "apkUrl": "https://github.com/exiacademy/exi-academy/releases/download/v1.6/ExiAcademy.v.1.6.apk",
-  "sha256": "429abab9a6f77bd05d6a9ef06476161881086223c420f927dd924fab94e1498a"
+  ]
 }
